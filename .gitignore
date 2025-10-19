@@ -1,0 +1,57 @@
+# --- Python cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+.ai-music-player/
+.ipynb_checkpoints/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- OS system files ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Build / Dist files ---
+build/
+dist/
+*.egg-info/
+*.egg
+
+# --- Streamlit cache ---
+.streamlit/
+.cache/
+
+# --- Local data & media ---
+data/
+media/
+*.db
+*.sqlite3
+
+# --- Logs ---
+*.log
+logs/
+nohup.out
+
+# --- Environment / Config files ---
+.env
+*.env
+secrets.json
+config.yaml
+config.yml
+
+# --- Temporary files ---
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
